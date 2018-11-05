@@ -5,7 +5,7 @@
 ## Lösungen zu Übungsblatt 2
  - [Aufgabe 1](https://github.com/sweIhm-ws2018-19/skillproject-di-1/tree/master/UML/Praktikum%202)
 [Aufgabe 1.1](https://github.com/sweIhm-ws2018-19/skillproject-di-1/blob/master/UML/Praktikum%202/Praktikum2_Aufgabe1.pdf)
-[Aufgabe 1.2](https://github.com/sweIhm-ws2018-19/skillproject-di-1/blob/master/UML/Praktikum%202/Praktikum2_Aufgabe2%20(1).pdf)
+[Aufgabe 1.2](https://github.com/sweIhm-ws2018-19/skillproject-di- /blob/master/UML/Praktikum%202/Praktikum2_Aufgabe2%20(1).pdf)
 [Aufgabe 1.3](https://github.com/sweIhm-ws2018-19/skillproject-di-1/blob/master/UML/Praktikum%202/Praktikum2_Aufgabe3.pdf)
 [Aufgabe 1.4](https://github.com/sweIhm-ws2018-19/skillproject-di-1/blob/master/UML/Praktikum%202/Praktikum2_Aufgabe4.pdf)
 [Aufgabe 1.5](https://github.com/sweIhm-ws2018-19/skillproject-di-1/blob/master/UML/Praktikum%202/Praktikum2_Aufgabe5.pdf)
