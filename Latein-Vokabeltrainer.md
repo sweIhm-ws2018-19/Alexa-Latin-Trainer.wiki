@@ -8,4 +8,4 @@ Du kannst entscheiden,
 - ob Vokabeln auf Deutsch oder Latein abfragt
 - dass Vokabeln zu bestimmten Themen wiederholt
 - die zuletzt gesicherten Inhalte berücksichtigt
-werden.
+<br/>werden.
