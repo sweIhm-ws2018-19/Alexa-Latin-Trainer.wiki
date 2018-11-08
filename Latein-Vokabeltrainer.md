@@ -7,5 +7,5 @@ Lerne nebenbei mit Alexa Latein und erziele bessere Fortschritte durch die Smart
 Du kannst entscheiden, 
 - ob Vokabeln auf Deutsch oder Latein abfragt
 - dass Vokabeln zu bestimmten Themen wiederholt
-- die zuletzt gesicherten Inhalte berücksichtigt
+- die zuletzt gesicherten Inhalte berücksichtigt  
 <br/>werden.
