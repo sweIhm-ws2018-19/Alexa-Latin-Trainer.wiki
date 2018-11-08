@@ -1,5 +1,5 @@
 ## Gutta cavat lapidem
-("Steter Tropfen höhlt den Stein")  -  _Ovid, römischer Dichter._
+("Steter Tropfen höhlt den Stein")  -  _Ovid, römischer Dichter._  
 Dein persönlicher Assistent fragt Deine geliebten, lateinischen Vokabeln ab und hilft Dir in der Schule dabei, den Lehrer zu verstehen oder eine Essensbestellung abzugeben.
 
 Deine Bestleistung wird gespeichert, so dass Du jederzeit vom Gedanken an einen neuen Rekord getrieben wirst. 
