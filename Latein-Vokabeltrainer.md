@@ -9,11 +9,3 @@ Du kannst entscheiden,
 - dass Vokabeln zu bestimmten Themen wiederholt
 - die zuletzt gesicherten Inhalte berücksichtigt
 werden.
-
-1. Starte den Skill.
-2. Entscheide, ob Alexa lateinische oder deutsche Worte abfragen soll.
-3. Entscheide, in welchem Kapitel Du einsteigen willst.
-4. Alexa sagt ein Wort und prüft Deine Antwort. 
-
-
-
