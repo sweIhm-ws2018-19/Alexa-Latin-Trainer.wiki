@@ -1,3 +1,5 @@
+# Latein Vokabeltrainer
+
 "Gutta cavat lapidem" (Steter Tropfen höhlt den Stein)  -  _Ovid, römischer Dichter._  
 <br/>
 Mit diesem Skill fragt Alexa Deine geliebten, lateinischen Vokabeln ab und hilft Dir in der Schule dabei, den Lehrer zu verstehen oder eine Essensbestellung abzugeben. 
