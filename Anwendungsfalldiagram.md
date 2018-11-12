@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-di-1/master/Project/Sprint_0/Anwendungsfalldiagram_LT.png)
