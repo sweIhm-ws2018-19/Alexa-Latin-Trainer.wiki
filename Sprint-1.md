@@ -1,7 +1,4 @@
 ## Sprintziel:
-
-***
-
 Im ersten Sprint soll der lauffähige Skill lediglich einem grundlegenden Ablauf folgen, d.h. ohne die später hinzuzufügenden Konfigurationsfeatures und mit nur einer begrenzten Anzahl an Vokabeln. 
 
 Die hier verwendeten User Stories sind demnach "Start Skill", "Evaluate Answer" und "Stop":
