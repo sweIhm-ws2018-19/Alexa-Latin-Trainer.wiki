@@ -1,0 +1,1 @@
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-1/blob/master/Project/Sprint_1/Sequenzdiagramm%20Sprint%201.png)
