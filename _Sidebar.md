@@ -1,7 +1,6 @@
 ### Legende des Vokabeltrainers
 
 ***
-
 **Sprint 0:** 
 * [Prototyp/ Storyline](https://getstoryline.com/shared/projects/b0fed93fd4283c54adf2f18086d1bbb4bfd7fda6)
 * [Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-di-1/wiki/Anwendungsfalldiagram)
@@ -13,3 +12,10 @@
 * [Sprintziel](https://github.com/sweIhm-ws2018-19/skillproject-di-1/wiki/Sprint-1)
 * [Sprint-Backlog](https://github.com/sweIhm-ws2018-19/skillproject-di-1/projects/1)
 * [UML Diagramme](https://github.com/sweIhm-ws2018-19/skillproject-di-1/wiki/Sequenzdiagramm-Sprint-1)
+
+***
+**Sprint 2:** 
+* [Sprintziel](https://github.com/sweIhm-ws2018-19/skillproject-di-1/wiki/Sprint-1)
+* [Sprint-Backlog](https://github.com/sweIhm-ws2018-19/skillproject-di-1/projects/1)
+* [UML Diagramme](https://github.com/sweIhm-ws2018-19/skillproject-di-1/wiki/Sequenzdiagramm-Sprint-1)
+* [Sprintziel](https://github.com/sweIhm-ws2018-19/skillproject-di-1/wiki/Sprint-1)
