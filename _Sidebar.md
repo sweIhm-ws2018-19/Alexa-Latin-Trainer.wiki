@@ -15,7 +15,7 @@
 
 ***
 **Sprint 2:** 
-* [Sprintziel](https://github.com/sweIhm-ws2018-19/skillproject-di-1/wiki/Sprint-1)
+* [Sprintziel](https://github.com/sweIhm-ws2018-19/skillproject-di-1/wiki/Sprint-2)
 * [Sprint-Backlog](https://github.com/sweIhm-ws2018-19/skillproject-di-1/projects/1)
 * [UML Diagramme](https://github.com/sweIhm-ws2018-19/skillproject-di-1/wiki/Sequenzdiagramm-Sprint-1)
-* [Sprintziel](https://github.com/sweIhm-ws2018-19/skillproject-di-1/wiki/Sprint-1)
+
