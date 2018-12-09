@@ -13,4 +13,4 @@
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-1/blob/master/Project/Sprint_2/progress_diagram.JPG)
 
 ***
-https://github.com/sweIhm-ws2018-19/skillproject-di-1/blob/master/Project/Sprint_2/highscore_diagram.JPG
+![](https://github.com/sweIhm-ws2018-19/skillproject-di-1/blob/master/Project/Sprint_2/highscore_diagram.JPG)
