@@ -7,4 +7,4 @@ Bei Auswahl des Modus "Fortschritt" wird ein Speicherstand für die Fortsetzung 
 Nach Beendigung der Abfrage wird der Fortschritt gesichert.
 Die User Stories "Highscore" und "Get results" werden wie folgt implementiert:
 Außerdem hat der User die Möglichkeit, seinen jetzigen Punktestand, sowie seinen Highscore abzufragen.
-Ebenso kann der Fortschritt erfragt werden und Alexa gibt dem User sein jetziges Kapitel aus. 
+Ebenso kann der Fortschritt erfragt werden und Alexa gibt dem User sein jetziges Kapitel mit der Anzahl der richtig beantworteten Fragen aus. 
